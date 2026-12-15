@@ -1,0 +1,61 @@
+{
+  "customers": {
+    "email: valeurs NULL": 300,
+    "birth_date: valeurs NULL": 200,
+    "city: valeurs NULL": 200,
+    "gender: libellés incohérents (M/male/F...)": 800,
+    "registration_date: format JJ/MM/AAAA": 200,
+    "email: majuscules + espace final": 200,
+    "birth_date: dates futures": 20,
+    "lignes dupliquées (exactes)": 100
+  },
+  "products": {
+    "brand: valeurs NULL": 10,
+    "unit_price: prix négatifs": 2,
+    "unit_cost > unit_price (marge négative)": 2,
+    "stock_quantity: valeurs négatives": 2,
+    "product_name: casse + espaces": 15,
+    "lignes dupliquées (exactes)": 5
+  },
+  "marketing": {
+    "end_date < start_date": 1,
+    "clicks > impressions": 1,
+    "conversions > clicks": 1,
+    "budget: valeurs NULL": 1
+  },
+  "orders": {
+    "order_status: casse incohérente": 1500,
+    "order_date: valeurs NULL": 100,
+    "order_date: date future": 50,
+    "customer_id orphelin (client inexistant)": 150,
+    "review_score hors de [1;5]": 62,
+    "lignes dupliquées (exactes)": 250
+  },
+  "order_items": {
+    "quantity <= 0": 321,
+    "discount hors de [0;1]": 160,
+    "product_id orphelin": 214,
+    "unit_price: valeurs NULL": 535,
+    "lignes dupliquées (exactes)": 321
+  },
+  "payments": {
+    "payment_method: valeurs NULL": 1000,
+    "payment_date: valeurs NULL": 500,
+    "amount négatif": 100,
+    "lignes dupliquées (exactes)": 150
+  },
+  "shipping": {
+    "delivery_date < shipping_date": 235,
+    "statut Delivered mais delivery_date NULL": 425,
+    "delivery_status: valeurs NULL": 476,
+    "shipping_cost négatif": 95
+  },
+  "returns": {
+    "return_reason: valeurs NULL": 106,
+    "refund_amount: valeurs NULL": 35,
+    "return_date antérieure à toute commande": 11,
+    "refund_amount négatif": 7,
+    "quantity = 0": 7,
+    "lignes dupliquées (exactes)": 18
+  }
+}
